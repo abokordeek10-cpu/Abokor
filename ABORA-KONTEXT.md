@@ -40,6 +40,7 @@ Keine Passwörter, API-Schlüssel, Zugangscodes oder den Demo-Code hier eintrage
   - `website/n8n/anfragen/` – Anfragen-Eingang: Formular → Claude (Dringlichkeit, Zusammenfassung, fehlende Angaben) → E-Mail an Chef → Erstantwort → Data Table `abora_anfragen`. Mehrere Betriebe über `betriebe.js` (`abora` = eigenes Formular, `test-sanitaer` = Testbetrieb).
   - `website/n8n/dashboard/` – Dashboard-API (Login per Zugangscode, SHA-256-Prüfsummen in `zugaenge.js`, Daten nur vom eigenen Betrieb).
   - `website/n8n/rueckruf/` – verpasster Anruf → Twilio-SMS → Claude-Zusammenfassung → SMS an Chef.
+  - `website/n8n/lead-scout/` – Lead-Scout: werktags Google-Maps-Suche (Places API) → Filter → Impressum → Claude → Telegram-Nachricht an Abokor (nichts wird an Betriebe verschickt).
   - Recherche-Agent (Zielkunden finden) und Demo-Workflow; Trend-Scout gehört zum GTA-Projekt des Bruders.
   - Zugänge in n8n: „Anthropic API“ (Header Auth x-api-key), SMTP (Google Workspace). Twilio: Testkonto, eigene Nummer noch klären.
 - **ElevenLabs:** geklonte Stimme „meine stimme“ (Voice-ID d0sz7I0K0CRY3FtLuSu0), Agent „Abora Rückruf-Assistent“.
