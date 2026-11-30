@@ -1,5 +1,5 @@
 // Abora Lead-Scout – 4. Claude-Auftrag je Betrieb (Impressum + Startseite auswerten)
-const MODELL = 'claude-opus-5-5';
+const MODELL = 'claude-haiku-5-5'; // günstiges Modell: reicht für Impressum lesen und Einstiegssatz
 const vorher = $('Impressum finden').all();
 const nullbar = { anyOf: [{ type: 'string' }, { type: 'null' }] };
 return $input.all().map((item, i) => {

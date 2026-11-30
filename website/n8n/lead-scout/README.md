@@ -14,4 +14,4 @@ Werktags um 7:15: 3 Google-Maps-Suchen (rotierend über Gewerke × Orte rund um 
 4. Import `lead-scout-workflow.json` → bei „Claude prüft“ Zugang **Anthropic API** prüfen → **Jetzt testen** → Nachricht kommt in Telegram → **Publish**.
 
 Gemeldete Betriebe werden gemerkt (nur im aktiven Workflow) und nie doppelt geschickt.
-Kosten: Google Places je Suche (Google gewährt ein monatliches Freikontingent, Preise prüfen), Claude ca. ein paar Cent pro Betrieb.
+Kosten: Google Places je Suche (monatliches Freikontingent, Preise prüfen) und Claude Haiku (günstigstes Modell) pro geprüftem Betrieb.
