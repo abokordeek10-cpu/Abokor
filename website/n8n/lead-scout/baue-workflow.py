@@ -40,8 +40,16 @@ nodes = [
     text_laden('Startseite laden', [1100, 100], '={{ $json.website }}'),
     node('Impressum finden', 'n8n-nodes-base.code', 2, [1320, 100], {'jsCode': code('3-impressum-link.js')}),
     text_laden('Impressum laden', [1540, 100], '={{ $json.impressumUrl }}'),
-    node('Auswerten', 'n8n-nodes-base.code', 2, [1760, 100], {'jsCode': code('4-auswerten.js')}),
-    node('Nachricht bauen', 'n8n-nodes-base.code', 2, [1980, 100], {'jsCode': mit('5-telegram.js')}),
+    node('Claude-Auftrag', 'n8n-nodes-base.code', 2, [1760, 100], {'jsCode': code('4-claude.js')}),
+    node('Claude prüft', 'n8n-nodes-base.httpRequest', 4.2, [1980, 100], {
+        'method': 'POST', 'url': 'https://api.anthropic.com/v1/messages',
+        'authentication': 'genericCredentialType', 'genericAuthType': 'httpHeaderAuth', 'sendHeaders': True,
+        'headerParameters': {'parameters': [{'name': 'anthropic-version', 'value': '2026-10-21'},
+                                            {'name': 'anthropic-beta', 'value': 'server-side-fallback-2026-07-01'}]},
+        'sendBody': True, 'specifyBody': 'json', 'jsonBody': '={{ JSON.stringify($json.claude) }}',
+        'options': {'timeout': 120000, 'response': {'response': {'fullResponse': True, 'neverError': True}}},
+    }, credentials={'httpHeaderAuth': {'name': 'Anthropic API'}}),
+    node('Nachricht bauen', 'n8n-nodes-base.code', 2, [2200, 100], {'jsCode': mit('5-telegram.js')}),
     node('Nichts gefunden', 'n8n-nodes-base.code', 2, [1100, 320], {'jsCode': einst + "\nreturn [{ json: { chatId: EINSTELLUNGEN.telegramChatId, text: '🔎 <b>Abora Lead-Scout</b>\\nHeute keine neuen passenden Betriebe gefunden.' } }];"}),
     node('An Telegram', 'n8n-nodes-base.telegram', 1.2, [2420, 200], {
         'resource': 'message', 'operation': 'sendMessage', 'chatId': '={{ $json.chatId }}', 'text': '={{ $json.text }}',
@@ -51,7 +59,7 @@ nodes = [
 kanten = [('Werktags 7:15', 'Suchauftrag', 0), ('Jetzt testen', 'Suchauftrag', 0), ('Suchauftrag', 'Google Maps suchen', 0),
           ('Google Maps suchen', 'Filtern', 0), ('Filtern', 'Treffer?', 0), ('Treffer?', 'Startseite laden', 0),
           ('Treffer?', 'Nichts gefunden', 1), ('Startseite laden', 'Impressum finden', 0), ('Impressum finden', 'Impressum laden', 0),
-          ('Impressum laden', 'Auswerten', 0), ('Auswerten', 'Nachricht bauen', 0),
+          ('Impressum laden', 'Claude-Auftrag', 0), ('Claude-Auftrag', 'Claude prüft', 0), ('Claude prüft', 'Nachricht bauen', 0),
           ('Nachricht bauen', 'An Telegram', 0), ('Nichts gefunden', 'An Telegram', 0)]
 connections = {}
 for a, b, i in kanten:
