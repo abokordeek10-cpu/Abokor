@@ -1,0 +1,3 @@
+Quelle: https://github.com/coreyhaines31/marketingskills
+Commit: 2bf95edb4ebd37198ab7fd18b99ba95c2145ec64 (26.11.2026)
+Lizenz: MIT (siehe MARKETINGSKILLS-LICENSE)
