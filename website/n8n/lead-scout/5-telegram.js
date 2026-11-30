@@ -29,8 +29,15 @@ $input.all().forEach((item, i) => {
     `🗺 <a href="${esc(l.maps)}">Google Maps</a>`,
   ].filter(Boolean).join('\n'));
 });
-const kopf = `🔎 <b>Abora Lead-Scout</b> · ${new Date().toLocaleDateString('de-DE')}\n`;
-const text = blöcke.length
-  ? kopf + `Neue passende Betriebe: ${blöcke.length}\n\n` + blöcke.join('\n\n────────\n\n') + '\n\nNur zur Info: Nichts wurde verschickt.'
-  : kopf + 'Heute keine neuen passenden Betriebe gefunden.';
-return [{ json: { chatId: EINSTELLUNGEN.telegramChatId, text: text.slice(0, 4000) } }];
+const kopf = `🔎 <b>Abora Lead-Scout</b> · ${new Date().toLocaleDateString('de-DE')}`;
+if (!blöcke.length) return [{ json: { chatId: EINSTELLUNGEN.telegramChatId, text: kopf + '\nHeute keine neuen passenden Betriebe gefunden.' } }];
+// Telegram erlaubt ca. 4096 Zeichen pro Nachricht: in Teile aufteilen
+const teile = [];
+let aktuell = '';
+for (const b of blöcke) {
+  if (aktuell && (aktuell + '\n\n────────\n\n' + b).length > 3700) { teile.push(aktuell); aktuell = b; }
+  else aktuell = aktuell ? aktuell + '\n\n────────\n\n' + b : b;
+}
+if (aktuell) teile.push(aktuell);
+return teile.map((t, i) => ({ json: { chatId: EINSTELLUNGEN.telegramChatId,
+  text: `${kopf} · Teil ${i + 1}/${teile.length}\nNeue passende Betriebe gesamt: ${blöcke.length}\n\n${t}` + (i === teile.length - 1 ? '\n\nNur zur Info: Nichts wurde verschickt.' : '') } }));
