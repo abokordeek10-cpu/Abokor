@@ -51,6 +51,7 @@ Keine Passwörter, API-Schlüssel, Zugangscodes oder den Demo-Code hier eintrage
 - Strategie: `website/marketing/STRATEGIE-90-TAGE.md`. Founder-Analyse: `founder/`.
 - **Recht:** Werbe-E-Mails/SMS an Firmen ohne Einwilligung sind nach § 7 UWG unzulässig; Abokor hat entschieden, trotzdem einzelne persönliche E-Mails zu schicken (je Betrieb nur eine, keine Serien). Claude verschickt sie nicht selbst, sondern legt höchstens Entwürfe an. Anrufe bei Firmen mit mutmaßlichem Interesse und Briefe sind erlaubt. KI-Anrufe nur mit Einwilligung und Offenlegung.
 - **Upwork:** Freelancer-Profil „Abokor O.“ umgestellt auf „n8n & AI Automation Expert …“, Abora als Firma und Referenzprojekt eingetragen. Portfolio-Bilder und -Texte: `website/marketing/upwork/portfolio/`. Stundensatz noch 25 $ (Empfehlung 45 $), 0 Connects.
+- **Marketing-Team:** Agent `marketing-team` (`.claude/agents/marketing-team.md`) mit Grunddatei `.agents/product-marketing.md` und Logbuch `website/marketing/MARKETING-LOGBUCH.md`.
 - **Skills im Projekt:** Founder-Skills (`founder-*`) und 53 Marketing-Skills von Corey Haines (MIT) in `.claude/skills/`. Bei cold-email/prospecting/sms deutsches Recht beachten.
 - Kandidaten für erste Ansprache (Daten noch prüfen): Beikert GmbH (Viernheim), Hans Winkenbach GmbH (Viernheim), Ringhof Elektro GmbH (Viernheim), Pfrang OHG (Weinheim), Hill Sanitär GmbH (Weinheim).
 

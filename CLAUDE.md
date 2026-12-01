@@ -5,3 +5,4 @@
 - Website-Regeln: `website/CLAUDE.md`
 - GTA-Stream-Projekt des Bruders: `bruder-stream/`
 - Mit dem Inhaber Deutsch, Du-Form, einfache Sprache.
+- **Marketing und Vertrieb** (Content, Videos, Texte, Kampagnen, Ansprache, Upwork): an den Agenten `marketing-team` geben (`.claude/agents/marketing-team.md`). Marketing-Grunddatei: `.agents/product-marketing.md`, Logbuch: `website/marketing/MARKETING-LOGBUCH.md`.
