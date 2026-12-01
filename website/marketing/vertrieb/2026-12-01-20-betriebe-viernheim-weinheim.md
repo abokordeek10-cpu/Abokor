@@ -208,3 +208,24 @@ ich bin Abokor Osman aus Viernheim. Sie schreiben auf Google: „Rufen Sie uns a
 - **Do 03.12.:** die 10 Weinheimer + Rest gleich.
 - Wer am Telefon „schicken Sie mal was“ sagt → E-Mail oben, Betreff beginnt mit „Wie besprochen: …“.
 - Ergebnis jedes Kontakts in `gespraeche.csv` eintragen.
+
+---
+
+## Stand 01.12.2026, nachts: Gmail-Entwürfe angelegt (nicht verschickt)
+
+8 Entwürfe liegen im Postfach **abokorosman@abora-automation.de** unter „Entwürfe“. Abu prüft und klickt selbst auf Senden.
+
+| Betrieb | E-Mail (laut Impressum) | Ansprechpartner (laut Impressum) |
+|---|---|---|
+| Horst Winkenbach | info@horst-winkenbach.com | Horst Winkenbach (Inhaber) |
+| Kiss & Waldecker GmbH | info@kiss-waldecker.de | Melanie und Benjamin Waldecker (GF) |
+| Hoock SHK | info@hoock-shk.de | Karl-Heinz Hoock (Inhaber), Sebastian Hoock |
+| Elektro Schillinger GmbH | info@elektroschillinger.de | Ivo Marinovic (GF) |
+| Spahn Elektroautomation GmbH | info@spahn-elektroautomation.de | Robert Spahn (GF) |
+| Marjanovic Meisterbetrieb | info@marjanovic-bau.de | Goran Marjanovic |
+| Bähr Holzbau GbR | mail@baehr-holzbau.de | Harald und Jürgen Bähr |
+| Repairix | info@repairix.de | Branko Gajic (GF, Firmensitz Mannheim) |
+
+**Keine E-Mail gefunden → nur anrufen:** Beikert (06204 5830, Abfrage abgebrochen), Hans Winkenbach (06204 3386), Dewald (06204 5441), PS Kälte Klima (06204 9309118, Adresse versteckt; GF Pflästerer/Schönborn), Elektro Ringhof (06204 969910), Zimmerei Rhein-Neckar (06204 6071874, Inhaber Edin Tahic), Hill-Sanitär (06201 12848), Franzmann (06201 90330), Weygoldt (06201 55382), Pfrang (06201 65965), Gartenprojekte Ratio (0151 26654333).
+
+**Raus:** SPR Gebäudetechnik hat auf der eigenen Website schon einen „KI-Assistenten“ zum Chatten → anderes Gespräch, nicht jetzt.
