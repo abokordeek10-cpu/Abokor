@@ -14,4 +14,5 @@ Das Marketing-Team trägt hier nach jeder Arbeit ein: was gemacht, entschieden, 
 - (noch keine echten Ergebnisse – Aufrufe, Anfragen und Kundenzitate hier eintragen)
 
 ## Einträge
+- **01.12.2026** – 3 Video-Skripte für Woche 1 (Di 01.12.–Fr 04.12.) erstellt: `content/2026-12-woche-1.md`. Ziel: Büro-Check. Posten (nach Abus OK, Abu postet selbst, TikTok + Instagram): Di 01.12. 19:15 „Verpasster Anruf“ (mit Demo-Hinweis), Do 03.12. 06:45 „Büro am Küchentisch“ (Büro-Check erklärt), Fr 04.12. 12:15 „Ehrlich: noch keine Kunden“ (Pilot 399 € statt 799 €). Drei Uhrzeiten bewusst verschieden zum Testen. Entschieden: alte Preise aus `redaktionsplan-4-wochen.md` (990 €/149 €) nicht mehr verwenden. Offen: Ergebnisse nach 48 h unter „Gelernt“ eintragen; Redaktionsplan auf neue Preise und Büro-Check umstellen.
 - **01.12.2026** – Marketing-Team angelegt (`.claude/agents/marketing-team.md`), Marketing-Grunddatei `.agents/product-marketing.md` v1 erstellt.
