@@ -21,3 +21,8 @@
 - Marjanovic und Repairix: hat Abu schon mit der alten, kurzen Version verschickt → nicht nochmal schreiben, nur anrufen.
 - Auswertung: Antworten nach 5 Werktagen zählen (Logbuch „Gelernt“).
 - Wer „Video“ will: Abu nimmt 2 Min. Bildschirmaufnahme der Demo mit Beispiel aus dem Gewerk auf.
+
+## Außerhalb der Region (ab 01.12.2026: ganz Deutschland)
+- Satz „Ich komme selbst aus der Region …“ ersetzen durch: „Ich sitze in Viernheim bei Mannheim und suche aktuell drei Handwerksbetriebe …“
+- Büro-Check per Video-Anruf (Google Meet/Zoom/WhatsApp-Video), nicht „ich komme vorbei“.
+- Briefe sind außerhalb der Region besonders gut (fallen auf, rechtlich sicher).

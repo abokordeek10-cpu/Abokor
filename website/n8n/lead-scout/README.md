@@ -1,6 +1,6 @@
 # Abora Lead-Scout (Google Maps → Telegram)
 
-Werktags um 7:15: 3 Google-Maps-Suchen (rotierend über Gewerke × Orte rund um Viernheim) → Filter (≥ 4,0 Sterne, ≥ 10 Bewertungen, eigene Website, in Betrieb, noch nie gemeldet) → Startseite + Impressum laden → Claude prüft (passt? Inhaber, E-Mail nur wenn wörtlich im Impressum, Besonderheit, persönlicher Einstiegssatz) → **eine Telegram-Nachricht** mit bis zu 5 Betrieben. **Es wird nichts an Betriebe verschickt.**
+Werktags um 7:15: 3 Google-Maps-Suchen (rotierend über Gewerke × Orte: Region Rhein-Neckar und große Städte in ganz Deutschland abwechselnd) → Filter (≥ 4,0 Sterne, ≥ 10 Bewertungen, eigene Website, in Betrieb, noch nie gemeldet) → Startseite + Impressum laden → Claude prüft (passt? Inhaber, E-Mail nur wenn wörtlich im Impressum, Besonderheit, persönlicher Einstiegssatz) → **eine Telegram-Nachricht** mit bis zu 5 Betrieben. **Es wird nichts an Betriebe verschickt.**
 
 ## Einrichten
 1. **Google Places API** (Cloud Shell im Projekt `abora-n8n`):
