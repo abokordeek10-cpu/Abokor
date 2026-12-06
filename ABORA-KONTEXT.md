@@ -1,12 +1,21 @@
 # Abora Automation – Gesamtkontext (Übergabe für neue Sitzungen)
 
-Stand: 30.11.2026. Diese Datei zuerst lesen. Sie fasst zusammen, was in der Aufbau-Sitzung entschieden und gebaut wurde.
+Stand: 06.12.2026. Diese Datei zuerst lesen. Sie fasst zusammen, was in der Aufbau-Sitzung entschieden und gebaut wurde.
 Keine Passwörter, API-Schlüssel, Zugangscodes oder den Demo-Code hier eintragen (das GitHub-Repo ist öffentlich).
+
+## 0. NEUAUSRICHTUNG (06.12.2026, hat Vorrang vor allem darunter)
+- **Neuer Name:** **Abora Consulting**, Unterzeile **„Consulting & Implementation“**.
+- **Keine Handwerker mehr als Zielgruppe.** Neu: Beratung und Umsetzung für Unternehmen allgemein (Vorschlag: kleine und mittlere Firmen, ca. 5–100 Mitarbeiter; Branchen später eingrenzen).
+- **Leistungen (Entwurf):** Abläufe automatisieren (n8n), KI-Assistenten (Chatbots, E-Mails, Wissensdatenbank), Anbindung an Firmen-Software (Microsoft 365, Google Workspace, CRM, Buchhaltung), Telefon-Assistent, Dashboards, Websites. **Videos (auch KI-Videos)** werden mit angeboten, stehen aber nicht im Namen.
+- **Ablauf beim Kunden (Vorschlag):** kostenloses Erstgespräch → Analyse/Workshop → Umsetzung (Projektpreis) → monatliche Betreuung. **Preise noch offen**, nichts erfinden.
+- **Ali Reza Ansari ist wieder dabei, als Mitinhaber.** Damit wird die Firma eine **GbR** (Abokor Deek Osman & Ali Reza Ansari). Offen: Gesellschaftsvertrag (inkl. Ausstiegsregel), Gewerbe ummelden, Finanzamt, Geschäftskonto, neues Impressum/Datenschutz (nur wörtlich von den Inhabern übernehmen). Aufteilung-Vorschlag: Ali Vertrieb/Erstgespräche, Abokor Technik/Umsetzung (mit Claude).
+- **Noch nicht umgesetzt:** Website, Marketing-Grunddatei (`.agents/product-marketing.md`), Upwork, Vertriebshandbuch stehen noch auf dem alten Handwerker-Stand. Umbau erst nach Preisen und GbR-Impressum.
+- Alles in Abschnitt 1–5 zu Handwerkern, Paketpreisen und „Ali ausgestiegen“ ist **überholt**, bleibt nur als Verlauf stehen.
 
 ## 1. Firma und Inhaber
 - **Abora Automation**, Einzelunternehmen, Kleinunternehmer nach § 19 UStG (keine Umsatzsteuer).
 - **Inhaber:** Abokor Deek Osman („Abu“), Werkstraße 29, 68519 Viernheim, 0176 87823235, abokorosman@abora-automation.de
-- Ali Reza Ansari war Mitgründer/Vertrieb und ist am **23.11.2026 ausgestiegen**. Nirgends mehr nennen. Abokor macht alles allein.
+- ~~Ali Reza Ansari ist am 23.11.2026 ausgestiegen.~~ **Überholt: Ali ist seit 06.12.2026 wieder dabei, als Mitinhaber (siehe Abschnitt 0).**
 - **Kommunikation mit Abokor:** Deutsch, Du-Form, einfache Sprache, kurze Schritte, Screenshots statt Fachbegriffe.
 - **Stand:** noch **0 zahlende Kunden**. Ziel: 3 zahlende Pilotbetriebe bis 31.01.2027. Vision: eigene Automatisierungsplattform, später weitere Branchen.
 
